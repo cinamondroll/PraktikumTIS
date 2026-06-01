@@ -8,13 +8,10 @@ use Tymon\JWTAuth\Exceptions\JWTException;
 use Tymon\JWTAuth\Facades\JWTAuth;
 use App\Models\User;
 use Illuminate\Support\Facades\Hash;
-
 use OpenApi\Attributes as OA;
 
 class AuthController extends Controller
 {
-
-
     public function register(Request $request)
     {
         $validated = $request->validate([
@@ -36,9 +33,8 @@ class AuthController extends Controller
         ], 201);
     }
 
-
     #[OA\Post(
-        path: "/v1/login",
+        path: "/api/v1/login",
         summary: "Login user dan mendapatkan JWT token",
         tags: ["Authentication"]
     )]
@@ -73,7 +69,6 @@ class AuthController extends Controller
         $user = User::where('email', $credentials['email'])->first();
 
         if (!$user || !Hash::check($credentials['password'], $user->password)) {
-
             return response()->json([
                 'message' => 'Invalid email or password'
             ], 401);
@@ -92,7 +87,7 @@ class AuthController extends Controller
     }
 
     #[OA\Get(
-        path: "/v1/profile",
+        path: "/api/v1/profile",
         summary: "Menampilkan profile user berdasarkan JWT token",
         tags: ["Authentication"],
         security: [["bearerAuth" => []]]
@@ -119,7 +114,6 @@ class AuthController extends Controller
     public function profile(Request $request)
     {
         try {
-
             $payload = $request->jwt_payload;
 
             return response()->json([
@@ -131,7 +125,6 @@ class AuthController extends Controller
                 ]
             ]);
         } catch (JWTException $e) {
-
             return response()->json([
                 'message' => 'Token is invalid or expired'
             ], 401);
@@ -154,14 +147,12 @@ class AuthController extends Controller
     public function logout()
     {
         try {
-
             JWTAuth::invalidate(JWTAuth::getToken());
 
             return response()->json([
                 'message' => 'User logged out successfully'
             ]);
         } catch (JWTException $e) {
-
             return response()->json([
                 'message' => 'Failed to logout, token invalid'
             ], 500);

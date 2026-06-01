@@ -19,7 +19,7 @@ class GatewayController extends Controller
     }
 
     #[OA\Get(
-        path: "/v1/gateway/students",
+        path: "/api/v1/gateway/students",
         summary: "Menampilkan data student melalui API Gateway",
         tags: ["API Gateway"],
         security: [["bearerAuth" => []]]

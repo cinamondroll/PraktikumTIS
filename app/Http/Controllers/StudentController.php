@@ -11,7 +11,7 @@ use OpenApi\Attributes as OA;
 class StudentController extends Controller
 {
     #[OA\Get(
-        path: "/v1/students",
+        path: "/api/v1/students",
         summary: "Menampilkan seluruh data student dari database beserta relasi course",
         tags: ["Students V1"]
     )]
@@ -202,7 +202,7 @@ class StudentController extends Controller
     }
 
     #[OA\Get(
-        path: "/v2/students",
+        path: "/api/v2/students",
         summary: "Menampilkan data student versi 2",
         tags: ["Students V2"]
     )]

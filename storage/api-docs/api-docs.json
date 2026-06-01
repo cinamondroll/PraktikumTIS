@@ -6,13 +6,13 @@
         "version": "1.0.0"
     },
     "paths": {
-        "/v1/login": {
+        "/api/v1/login": {
             "post": {
                 "tags": [
                     "Authentication"
                 ],
                 "summary": "Login user dan mendapatkan JWT token",
-                "operationId": "60ea6c037acd6167d9cd13e71538e375",
+                "operationId": "b9b760991d94b179960cd7ddc93eedf2",
                 "requestBody": {
                     "required": true,
                     "content": {
@@ -64,13 +64,13 @@
                 }
             }
         },
-        "/v1/profile": {
+        "/api/v1/profile": {
             "get": {
                 "tags": [
                     "Authentication"
                 ],
                 "summary": "Menampilkan profile user berdasarkan JWT token",
-                "operationId": "5ae24515a31c91678e365c2e6867eab9",
+                "operationId": "daa8885644f031e9e48c1457dff266f0",
                 "responses": {
                     "200": {
                         "description": "Profile berhasil ditampilkan",
@@ -116,13 +116,13 @@
                 ]
             }
         },
-        "/v1/gateway/students": {
+        "/api/v1/gateway/students": {
             "get": {
                 "tags": [
                     "API Gateway"
                 ],
                 "summary": "Menampilkan data student melalui API Gateway",
-                "operationId": "adaac81535365f09c95508dc6515f52e",
+                "operationId": "535b8576f0267a58bdc2744318048ffe",
                 "responses": {
                     "200": {
                         "description": "Data student berhasil ditampilkan melalui gateway",
@@ -199,13 +199,13 @@
                 ]
             }
         },
-        "/v1/students": {
+        "/api/v1/students": {
             "get": {
                 "tags": [
                     "Students V1"
                 ],
                 "summary": "Menampilkan seluruh data student dari database beserta relasi course",
-                "operationId": "a76b73bf8e79114f2b2729f244665d86",
+                "operationId": "3a8420677e3657ec19c6b44fe2aac089",
                 "responses": {
                     "200": {
                         "description": "Data student versi 1 berhasil ditampilkan"
@@ -213,13 +213,13 @@
                 }
             }
         },
-        "/v2/students": {
+        "/api/v2/students": {
             "get": {
                 "tags": [
                     "Students V2"
                 ],
                 "summary": "Menampilkan data student versi 2",
-                "operationId": "37d2e344d24cfd9396aa486d7f6d7c4f",
+                "operationId": "06564791d94177ee7b5425c195f84b08",
                 "responses": {
                     "200": {
                         "description": "Data student versi 2 berhasil ditampilkan dengan format baru"
