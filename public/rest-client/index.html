@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Praktikum REST API Client dengan Axios</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 700px;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 15px;
+            margin-right: 8px;
+            padding: 10px 14px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #2d89ef;
+            color: white;
+        }
+
+        button:hover {
+            background-color: #1b5fa7;
+        }
+
+        .danger {
+            background-color: #d9534f;
+        }
+
+        .danger:hover {
+            background-color: #b52b27;
+        }
+
+        .student-card {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+        }
+
+        .error {
+            color: red;
+            background-color: #ffecec;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .success {
+            color: green;
+            background-color: #eaffea;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Tugas Praktikum REST API Client Mahasiswa</h1>
+
+    <div class="container">
+        <h2>Form Data Mahasiswa</h2>
+
+        <label for="nim">NIM</label>
+        <input type="text" id="nim" placeholder="Masukkan NIM">
+
+        <label for="nama">Nama Mahasiswa</label>
+        <input type="text" id="nama" placeholder="Masukkan nama mahasiswa">
+
+        <label for="kodeMk">Kode Mata Kuliah</label>
+        <input type="text" id="kodeMk" placeholder="Contoh: CIE61205">
+
+        <label for="namaMk">Nama Mata Kuliah</label>
+        <input type="text" id="namaMk" placeholder="Contoh: Pemrograman Web">
+
+        <label for="sks">SKS</label>
+        <input type="number" id="sks" placeholder="Contoh: 3">
+
+        <button onclick="getStudents()">Tampilkan Semua Mahasiswa</button>
+        <button onclick="saveStudent()">Simpan Mahasiswa</button>
+        <button onclick="updateStudentName()">Ubah Nama Mahasiswa</button>
+        <button class="danger" onclick="deleteStudent()">Hapus Mahasiswa</button>
+    </div>
+
+    <div class="container">
+        <h2>Pesan</h2>
+        <div id="message"></div>
+    </div>
+
+    <div class="container">
+        <h2>Daftar Mahasiswa</h2>
+        <div id="studentList"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
