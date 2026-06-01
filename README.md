@@ -1,4 +1,4 @@
-# Todo API - Sistem Manajemen Mahasiswa & Autentikasi JWT
+# Praktikum TIS
 
 Repositori ini berisi proyek praktikum Tugas Ilmu Komputer (TIS) untuk mata kuliah Praktikum yang mengimplementasikan **RESTful API**, **API Gateway**, **Autentikasi JWT (JSON Web Token)**, serta **API Versioning (v1 & v2)** menggunakan framework Laravel.
 
